@@ -1,0 +1,10 @@
+{
+  "name": "eUSTP Portal Bersepadu",
+  "description": "Portal Bersepadu Unit Sumber dan Teknologi Pendidikan PPD Pasir Gudang - Mengurus data KPI Sekolah, Roster Personel, Latihan PPG, dan Pembantu RAG AI.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
